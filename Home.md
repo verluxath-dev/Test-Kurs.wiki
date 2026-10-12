@@ -19,6 +19,20 @@ Here is my text.
 
 ### Heading 3
 
+Create a Mail Link
+
+Syntax:
+
+[link text](mailto:email adress)
+
+Example:
+
+[devon_fix@yahoo.com](mailto:devon_fix@yahoo.com)
+
+Result:
+
+A link that allows the user to send a mail directly.
+
 #### Heading 4
 
 ##### Heading 5
